@@ -1,1 +1,6 @@
-1
+https://github.com/bratzgirlxoxo/___Katamari_Dev___/blob/master/Assets/Scripts/PlayerMovement_SC.cs
+
+This is a player movement script that is attached on the Katamari Ball
+
+The Original PlayerMovement Script that I wrote was manually when WASD and IJKL are both pressed that the player (Katamari Ball) can move, under a AnyKey if statement. 
+But The revised version is modified by Mattais. So it basically works when we use the Float vert1 = Input.GetAxis("Vertical")..and other ones is to define 2 new Input axes inside of the unity porject for the IJKL inputs (project settings > input). So instead of the original script that I wrote as something like (Input.GetKey(KeyCode.W)&& Input.GetKey(KeyCode.I)) to determine the forward movement, this new version checks to see if the value of vertical axis 1 and 2 is greater than 0. It means that they are both being pressed. Therefore, the same system is used for the horizontal movement. So the whole thing means that a value of 0 for any of the axes means that no key is being pressed for that axis. So, a value of 0 for the Horizontal2 Axis means neither J or L are being pressed.
